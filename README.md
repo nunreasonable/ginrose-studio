@@ -4,6 +4,19 @@
 
 <p align="center">A Roblox Studio launcher for Linux, built around <a href="https://github.com/microlift/rosemary">Rosemary</a>.</p>
 
+> [!IMPORTANT]
+> **This repository is archived.** Ginrose Studio is released from
+> [nunreasonable/ginrose](https://github.com/nunreasonable/ginrose/releases) now,
+> under tags like `studio-v26.0.6.0`. The releases up to 26.0.6.0 stay here. To install or
+> update the Flatpak:
+>
+> ```sh
+> curl -fsSL https://raw.githubusercontent.com/nunreasonable/ginrose/main/install-flatpak.sh | sh -s -- --studio
+> ```
+>
+> The old command below still works: this repository's `install.sh` now runs
+> that one.
+
 > [!WARNING]
 > ## This is a personal project
 >
